@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #000;
+  color: #fff;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+#ui {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+  background: rgba(0,0,0,0.7);
+  z-index: 10;
+  border-bottom: 1px solid #00ff88;
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: #00ff88;
+  font-size: 1.4em;
+}
+
+.hint {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* Responsivo para móvil */
+@media (max-width: 768px) {
+  h2 { font-size: 1.2em; }
+  #ui { padding: 12px; }
+}
